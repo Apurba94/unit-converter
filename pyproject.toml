@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unit-converter"
+version = "0.1.0"
+description = "Batch-convert CSV columns between scientific units (mass, length, temperature, concentration)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "JANIN A APURBA", email = "japurba97@gmail.com"}]
+keywords = ["research", "automation", "reproducibility", "academic"]
+dependencies = []
+
+[project.scripts]
+unit-converter = "unit_converter.cli:main"
+
+[tool.setuptools]
+packages = ["unit_converter"]
